@@ -1,0 +1,2 @@
+class CanvasPublishError(RuntimeError):
+    pass

@@ -1,0 +1,66 @@
+############################
+# Python
+############################
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+
+############################
+# Virtual Environments
+############################
+.venv/
+venv/
+env/
+
+############################
+# Environment & Secrets
+############################
+.env
+.env.*
+.streamlit/secrets.toml
+*.key
+*.pem
+
+############################
+# Streamlit
+############################
+.streamlit/config.toml
+
+############################
+# Logs & Runtime
+############################
+*.log
+logs/
+
+############################
+# Cache / Temp
+############################
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+############################
+# Canvas / Course Builder
+############################
+generated_courses/
+exported_courses/
+canvas_exports/
+*.zip
+*.csv
+*.jsonl
+
+############################
+# Jupyter (if any labs/tests)
+############################
+.ipynb_checkpoints/
+
+############################
+# OS / Editor junk
+############################
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
